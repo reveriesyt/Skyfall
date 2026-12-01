@@ -10,8 +10,6 @@ Keep Steam open and run the same EXE again to play. It uses the saved game folde
 
 Requires Skyrim SE 1.7.104 / SKSE 2.3.1 and Fallout 4 1.11.240 / F4SE 0.7.9.
 
-Includes the Helgen tower recovery, live collision updates for mapped interior objects, Gunjar's quest activation through Fallout 4, and shared level and XP progress. Build-tested.
-
 **F10** toggles the bridge. Press it to return to Skyrim’s native controls, and press it again to resume as the Fallout 4 character. Save through Skyrim to keep the paired Fallout 4 state.
 
 This is a pre-alpha. Keep a backup save.
