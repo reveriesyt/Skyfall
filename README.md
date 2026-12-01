@@ -1,4 +1,4 @@
-# SkyFall · Pre-alpha 0.0.9
+# SkyFall · Pre-alpha 0.0.10
 
 Play Fallout 4’s native character, weapons, VATS and Pip-Boy in Skyrim’s world. Both games run together. Skyrim runs the world and quests, and Fallout 4 controls your character once the bridge attaches.
 
