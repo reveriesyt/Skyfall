@@ -1,10 +1,10 @@
-# SkyFall · Pre-alpha 0.0.10
+# SkyFall · Pre-alpha 0.0.11
 
 Play Fallout 4’s native character, weapons, VATS and Pip-Boy in Skyrim’s world. Both games run together. Skyrim runs the world and quests, and Fallout 4 controls your character once the bridge attaches.
 
 ## Install and play
 
-Run SkyFall-v0.0.10-prealpha.exe and choose your Skyrim and Fallout 4 folders. Setup installs missing SkyFall files directly into the games and keeps existing files.
+Run SkyFall-v0.0.11-prealpha.exe and choose your Skyrim and Fallout 4 folders. Setup installs missing SkyFall files directly into the games and keeps existing files.
 
 Keep Steam open and run the same EXE again to play. It uses the saved game folders, enables GPU handoff, and follows Skyrim's saved resolution within the bridge's supported range. Press F10 to switch between the Fallout 4 character and Skyrim's native controls.
 
